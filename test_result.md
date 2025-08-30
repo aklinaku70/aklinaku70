@@ -161,6 +161,9 @@ backend:
         - working: true
           agent: "main"
           comment: "User creation and profile management with levels (beginner, intermediate, advanced)"
+        - working: true
+          agent: "testing"
+          comment: "User management fully functional. Tested user creation with German names, user retrieval by ID, and listing all users. All CRUD operations working correctly. User profiles properly store level information and metadata."
 
   - task: "Chat Session Management"
     implemented: true
