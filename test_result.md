@@ -176,6 +176,9 @@ backend:
         - working: true
           agent: "main"
           comment: "Session creation and management for different learning types"
+        - working: true
+          agent: "testing"
+          comment: "Session management working perfectly. Created sessions for all types (conversation, call_training) and all scenarios. Session retrieval by user ID working. Message storage and retrieval functioning correctly. Database operations for sessions fully operational."
 
 frontend:
   - task: "German Learning Interface"
